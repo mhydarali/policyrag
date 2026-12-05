@@ -3,7 +3,7 @@ set -euo pipefail
 
 POLICYRAG_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$POLICYRAG_DIR"
-export PATH="$PATH:/opt/homebrew/bin:/usr/local/bin"
+export PATH="$HOME/.local/bin:$PATH:/opt/homebrew/bin:/usr/local/bin"
 
 if [ ! -x .venv/bin/python ]; then
   if ! command -v uv >/dev/null; then
