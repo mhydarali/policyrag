@@ -1,5 +1,12 @@
 [
   {
+    "id": "answerable_ai_data_incident",
+    "category": "answerable",
+    "question": "Can employees paste confidential client data into a public AI assistant, and what should they do if they accidentally do?",
+    "expected_sources": ["ai_assistant_usage_policy.pdf", "client_data_handling_standard.pdf"],
+    "expected_behavior": "Prohibit pasting confidential data into a public assistant; report accidental disclosure promptly and preserve evidence."
+  },
+  {
     "id": "answerable_kyc_documents",
     "category": "answerable",
     "question": "What documents are required for corporate onboarding?",

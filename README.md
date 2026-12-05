@@ -4,6 +4,21 @@ PolicyRAG is a local document intelligence demo for enterprise-style retrieval o
 
 The project uses fake policy documents only. It does not use paid APIs, private data, or NDA material.
 
+## Executive phone demo
+
+`demo_app.py` is a focused, phone-friendly walkthrough. It starts with one question that requires two synthetic policies, shows a short local AI answer with source IDs, and lets a viewer inspect the supporting passages. A second example demonstrates refusal when the documents do not support an answer. The original `app.py` remains the detailed technical view.
+
+On a local computer with `uv` and Ollama installed:
+
+```bash
+ollama pull qwen2.5:3b
+./run-local.sh
+```
+
+Open `http://127.0.0.1:8502`. The launcher sets up dependencies and builds the local index on first use. For the Mac mini and private Tailscale phone route, follow [the phone demo setup](docs/mac-mini-phone-demo.md). PolicyRAG uses a second HTTPS port, so it can run alongside SalleQ.
+
+The demo uses local embeddings, local vector search, and a local Ollama model. No paid inference service is required. Source IDs are checked against retrieved passages; this does not verify every claim in the generated answer. The PDFs are fictional and no enterprise system is connected.
+
 ![PolicyRAG Streamlit app showing strict retrieval with cited policy excerpts](docs/images/policyrag-streamlit.png)
 
 ## Business Value
@@ -107,6 +122,7 @@ The app falls back to local models in this order when available:
 
 ```text
 llama3.2:latest
+qwen2.5:3b
 phi3:latest
 qwen3:0.6b
 llama3.2:1b

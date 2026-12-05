@@ -50,7 +50,8 @@ def main() -> None:
     for item in answerable:
         expected_sources = item.get("expected_sources", [])
         assert expected_sources, f"Answerable eval missing expected source: {item['id']}"
-        assert_retrieves_expected_source(str(item["question"]), str(expected_sources[0]))
+        for expected_source in expected_sources:
+            assert_retrieves_expected_source(str(item["question"]), str(expected_source))
     print("Answerable eval questions retrieve expected sources.")
 
     known_question = "What documents are required for corporate onboarding?"

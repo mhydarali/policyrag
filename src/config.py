@@ -21,6 +21,7 @@ OLLAMA_BASE_URL = "http://localhost:11434"
 DEFAULT_OLLAMA_MODEL = "llama3.2:latest"
 OLLAMA_MODEL_FALLBACKS = [
     "llama3.2:latest",
+    "qwen2.5:3b",
     "phi3:latest",
     "qwen3:0.6b",
     "llama3.2:1b",

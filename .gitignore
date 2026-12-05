@@ -10,3 +10,4 @@ logs/*
 !logs/.gitkeep
 
 .streamlit/secrets.toml
+.streamlit/config.toml
