@@ -44,7 +44,13 @@ def main() -> None:
         "[browser]\n"
         f"serverAddress = {json.dumps(host)}\n"
         f"serverPort = {port}\n"
-        "gatherUsageStats = false\n",
+        "gatherUsageStats = false\n\n"
+        "[theme]\n"
+        'base = "light"\n'
+        'primaryColor = "#1d5a47"\n'
+        'backgroundColor = "#fcfdfb"\n'
+        'secondaryBackgroundColor = "#f2f6f0"\n'
+        'textColor = "#19352f"\n',
         encoding="utf-8",
     )
     print(f"Configured Streamlit for {configured[0] if configured else 'local browser access'}")
